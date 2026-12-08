@@ -6,7 +6,7 @@ mfa.gov.ua
 cf.877774.xyz
 www.shopify.com
 www.ntu.edu.sg
-cf.130519.xyz
+cfsaas-0febf5a5-16b2f75f.1d.us.ci
 yg1.ygkkk.dpdns.org
 cloudflare-ip.mofashi.ltd
 nexusmods.com
